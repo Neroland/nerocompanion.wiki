@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/scout-drone/>
+
 # Scout Drone
 
 A faster flying drone that looks ahead for you. Crafted from glass, a Blank Chip, an iron ingot, redstone, a

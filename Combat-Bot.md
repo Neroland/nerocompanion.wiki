@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/combat-bot/>
+
 # Combat Bot
 
 A small walking turret that guards you. Crafted from glass, a Blank Chip, 2 iron ingots, redstone, an iron sword

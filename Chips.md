@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/chips/>
+
 # Chips
 
 Chips upgrade a companion. Every chip starts from a **Blank Chip** (copper ingot + redstone + iron nugget, makes 2).

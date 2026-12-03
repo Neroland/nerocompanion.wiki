@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/modes/>
+
 # Modes
 
 A companion always has one mode (job). Pick it from the **Remote's radial** (hold use; keys 1-8 also work), from the

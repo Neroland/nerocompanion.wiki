@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/mining-bot/>
+
 # Mining Bot
 
 A walking bot that digs out an area you mark. Crafted from glass, a Blank Chip, 2 iron ingots, redstone and an iron

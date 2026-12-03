@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/repair-bot/>
+
 # Repair Bot
 
 A walking bot with welder arms. Crafted from glass, a Blank Chip, 2 iron ingots, redstone and a grindstone.

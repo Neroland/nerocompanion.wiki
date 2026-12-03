@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/scrapling/>
+
 # Scrapling
 
 A little pet built from scrap. It never fights and never works; it keeps you company.

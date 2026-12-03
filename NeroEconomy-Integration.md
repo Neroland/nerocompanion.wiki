@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/neroeconomy-integration/>
+
 # NeroEconomy integration
 
 NeroCompanion works with or without **NeroEconomy**. When NeroEconomy is installed:

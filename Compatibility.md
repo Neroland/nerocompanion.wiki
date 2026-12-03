@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/compatibility/>
+
 # Compatibility
 
 NeroCompanion needs only **Neroland Core** (1.17.4 or later). Every other Neroland mod is optional; each adds

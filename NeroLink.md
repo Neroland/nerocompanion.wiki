@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/nerolink/>
+
 # NeroLink (companion app)
 
 With the **NeroLink** bridge mod installed on the server, the NeroLink phone app shows your companions next to

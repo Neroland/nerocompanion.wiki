@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/bond-and-personality/>
+
 # Bond & Personality
 
 Bond and personality are cosmetic. They never change what a companion can do.

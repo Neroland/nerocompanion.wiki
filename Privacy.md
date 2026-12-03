@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/privacy/>
+
 # Privacy
 
 NeroCompanion keeps only what it needs to run your companions, on the server, and lets you see it, export it and

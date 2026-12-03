@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/skins-and-hats/>
+
 # Skins & Hats
 
 Looks only change how a companion looks; they never change what it can do. Choose them in the **Skin Studio**

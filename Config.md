@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/config/>
+
 # Config
 
 Every setting lives in `config/nerocompanion.properties` and reloads with `/neroland config reload`. **Server**

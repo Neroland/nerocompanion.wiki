@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/server-admin/>
+
 # Server Admin
 
 Notes for people running a server with NeroCompanion. Every setting is listed in [Config](Config.md) and every

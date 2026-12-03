@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/recovery-and-death-salvage/>
+
 # Recovery & Death Salvage
 
 ## A lost companion always comes back

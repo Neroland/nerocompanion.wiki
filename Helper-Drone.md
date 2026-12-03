@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/helper-drone/>
+
 # Helper Drone
 
 A small flying drone and the easiest companion to start with. Crafted from glass, a Blank Chip, 2 iron ingots,

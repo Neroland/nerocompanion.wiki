@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerocompanion/companions/>
+
 # Companions
 
 Seven companion types ship with NeroCompanion. Each one lives in a **Companion Capsule** when it is not out: use the
